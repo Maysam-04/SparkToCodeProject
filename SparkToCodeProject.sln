@@ -18,6 +18,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP Task 1", "OOP Task 1\OO
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP Task 2", "OOP Task 2\OOP Task 2.csproj", "{BB44D195-454B-4883-A7F0-C5CE37DCFAF9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCoreProject", "EFCoreProject\EFCoreProject.csproj", "{4AAD8772-C1CC-4BF5-8034-32D3D0057227}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E-CommerceDB Task", "E-CommerceDB Task\E-CommerceDB Task.csproj", "{21ECAE95-9057-445B-AA64-392B4DD7C376}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -60,5 +64,13 @@ Global
 		{BB44D195-454B-4883-A7F0-C5CE37DCFAF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BB44D195-454B-4883-A7F0-C5CE37DCFAF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BB44D195-454B-4883-A7F0-C5CE37DCFAF9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AAD8772-C1CC-4BF5-8034-32D3D0057227}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AAD8772-C1CC-4BF5-8034-32D3D0057227}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AAD8772-C1CC-4BF5-8034-32D3D0057227}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AAD8772-C1CC-4BF5-8034-32D3D0057227}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21ECAE95-9057-445B-AA64-392B4DD7C376}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21ECAE95-9057-445B-AA64-392B4DD7C376}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21ECAE95-9057-445B-AA64-392B4DD7C376}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21ECAE95-9057-445B-AA64-392B4DD7C376}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
