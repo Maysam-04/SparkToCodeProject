@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("E-CommerceDB Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4984b949ca3b06365d31a1a357e9d74d4c5eb5b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b918ac79f109e20dea562d9f6d40810bbd134b35")]
 [assembly: System.Reflection.AssemblyProductAttribute("E-CommerceDB Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("E-CommerceDB Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
